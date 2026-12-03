@@ -1,1 +1,39 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reto de la tabla periódica</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head><body><main><header><span class="tag">QUÍMICA · MODO ESTUDIO</span><h1>⚗️ Reto de la tabla periódica</h1><p>Aprende los 118 elementos a tu ritmo.</p></header><section id="menu" class="panel"><h2>¿Qué quieres estudiar?</h2><button data-mode="symbol">Símbolos</button><button data-mode="name">Nombres</button><button data-mode="full">Tabla periódica completa</button></section><section id="game" hidden><div class="toolbar"><strong id="mode"></strong><button id="check">✓ Corregir</button><button id="reset">↻ Reiniciar</button><button id="change">Cambiar modo</button></div><div class="stats" aria-live="polite"><span>Aciertos <b id="good">—</b></span><span>Errores <b id="bad">—</b></span><span>Sin rellenar <b id="empty">118</b></span><span>Nota <b id="score">—</b></span></div><p id="message" aria-live="polite">Completa las casillas y pulsa Corregir.</p><div class="scroll"><div id="table"></div></div><p class="hint">En pantallas pequeñas, desliza la tabla horizontalmente. Las tildes no penalizan; los símbolos deben respetar mayúsculas y minúsculas.</p></section></main></body></html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/png" href="atomo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reto de la tabla periódica</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <main>
+        <header><span class="tag">QUÍMICA · MODO ESTUDIO</span>
+            <h1>⚗️ Reto de la tabla periódica</h1>
+            <p>Aprende los 118 elementos a tu ritmo.</p>
+        </header>
+        <section id="menu" class="panel">
+            <h2>¿Qué quieres estudiar?</h2><button data-mode="symbol">Símbolos</button><button
+                data-mode="name">Nombres</button><button data-mode="full">Tabla periódica completa</button>
+        </section>
+        <section id="game" hidden>
+            <div class="toolbar"><strong id="mode"></strong><button id="check">✓ Corregir</button><button id="reset">↻
+                    Reiniciar</button><button id="change">Cambiar modo</button></div>
+            <div class="stats" aria-live="polite"><span>Aciertos <b id="good">—</b></span><span>Errores <b
+                        id="bad">—</b></span><span>Sin rellenar <b id="empty">118</b></span><span>Nota <b
+                        id="score">—</b></span></div>
+            <p id="message" aria-live="polite">Completa las casillas y pulsa Corregir.</p>
+            <div class="scroll">
+                <div id="table"></div>
+            </div>
+            <p class="hint">En pantallas pequeñas, desliza la tabla horizontalmente. Las tildes no penalizan; los
+                símbolos deben respetar mayúsculas y minúsculas.</p>
+        </section>
+    </main>
+</body>
+
+</html>
